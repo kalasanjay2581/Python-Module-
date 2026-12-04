@@ -1,0 +1,5 @@
+Assignment Project:
+
+Create a Simple Calculator that can perform basic operations on basis of user input
+
+Consider the concepts of functions, loops and Input function to create this project.
